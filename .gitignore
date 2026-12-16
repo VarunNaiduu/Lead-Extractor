@@ -58,3 +58,10 @@ sellbird.yaml.*
 harvey.local.yaml
 harvey.local.yaml.*
 harvey.yaml.*
+
+# Local prospect reports and OAuth downloads
+Recaho-Prospects/
+Client candidates.csv
+Channel partner candidates.csv
+client_secret*.json
+testing.json

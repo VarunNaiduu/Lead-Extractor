@@ -24,3 +24,11 @@ Open the private dashboard link printed in your terminal. Use Discover to choose
 Use your own credentials and keep email approval enabled during testing. Keep OAuth files, dashboard links, training output and prospect records private. The primary mailbox refresh token is stored locally in a JSON file. Use a dedicated test account.
 
 See the [upstream guide](SELLBIRD.md) for provider setup and CLI options. This distribution retains the [AGPL-3.0-only license](LICENSE) and [copyright notices](NOTICE).
+
+## Prospect reports
+
+Use separate CSVs for [client outlets](templates/client-candidates.csv) and [channel partners](templates/channel-partner-candidates.csv). Save populated copies outside the repository. Both templates include the company, contact name, professional phone, work email, country, business activity and source URL.
+
+Check that each source ties the phone and email to the named person. Record hospitality operations for outlets and relevant implementation or distribution experience for partners. A directory listing alone does not establish product fit or email deliverability.
+
+These templates are for research. Map the work email column to `email` before using Sellbird's CSV importer.
