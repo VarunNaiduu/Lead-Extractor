@@ -26,3 +26,7 @@ The public repository contains source and blank templates. Use the configured pr
 Keep email approval enabled. Discovery does not authorize sending. Before outreach, confirm the sender, offer, meeting arrangements, current pricing and postal address. Review the local security audit. The primary mailbox stores its refresh token in a local JSON file.
 
 Check branch status and review the staged diff before publishing. Preserve Sellbird attribution, LICENSE and NOTICE. Verify the remote commit after pushing.
+
+## Repository updates
+
+Include handover changes with each project update. Summarize the proposed changes and obtain the owner's approval before committing and pushing. An explicit request to publish those changes counts as approval. After approval, handle the commit, push and remote verification directly where access permits. Report any pending local commits if publication fails.
