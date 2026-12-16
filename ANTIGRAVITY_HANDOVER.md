@@ -8,7 +8,13 @@ On 16 December 2026 the operator confirmed that Gmail accepted one approved test
 
 ## Primary sender status
 
-On 16 December 2026 the primary sender in the private workspace configuration was switched from the Gmail trial address to the Microsoft 365 primary mailbox (`provider: microsoft`). Microsoft Entra OAuth sign-in and domain DMARC/DKIM checks remain pending before any outreach, and campaign email approval remains enabled. Private mailbox addresses, credentials, tokens and local settings stay outside Git.
+On 16 December 2026 the primary sender in the private workspace configuration was updated to the Gmail sender (`provider: gmail`) with OAuth sign-in and `sellbird gmail test` verified. Campaign email approval (`require_approval: true`) remains enabled. Private mailbox addresses, credentials, tokens and local settings stay outside Git.
+
+## Outreach & batch 2 status (16 December 2026)
+
+- Saved separate private outreach templates for **Direct Clients (India)** and **Channel Partners (International)** in the private workspace (`skills/direct_client_email_template.md`, `skills/email_rules.md`, and `skills/Email-Templates.md`).
+- Completed approved direct sends for all **12** verified international channel partners from the first reviewed pass and the first **15** strict-verified India direct clients (**53 of 68** India direct clients remain unsent; **29** total emails sent on 16 December 2026, including 2 delivery tests). Pause further sending for today and pace remaining batches gradually.
+- Completed a second verified international channel partner research pass (**14** new candidates across Australia, UK, New Zealand, Ireland, Fiji and Saudi Arabia) and saved it privately in `~/Desktop/Recaho-Prospects/Channel partner candidates - batch 2 (2026-12-16).csv` after moving the earlier desktop prospect files to the Bin.
 
 ## Resume here
 
@@ -25,7 +31,7 @@ Review the existing prospect reports before collecting more contacts. The first 
 
 ## Operations
 
-The public repository contains source and blank templates. Use the configured private workspace for research and mailbox operations. Compare changes before syncing code between them. Keep credentials, mailbox tokens, lead data, trained product files and local settings outside Git.
+The `VarunNaiduu/Lead-Extractor` repository is private and tracks source, docs and blank templates. Use the configured private workspace for research and mailbox operations. Compare changes before syncing code between them. Keep credentials, mailbox tokens, lead data, trained product files and local settings outside Git.
 
 Keep email approval enabled. Discovery does not authorize sending. Before outreach, confirm the sender, offer, meeting arrangements, current pricing and postal address. Review the local security audit. The primary mailbox stores its refresh token in a local JSON file.
 
