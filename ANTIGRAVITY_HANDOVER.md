@@ -6,6 +6,10 @@ Updated 16 December 2026
 
 On 16 December 2026 the operator confirmed that Gmail accepted one approved test message and the intended recipient received it. The direct provider test did not exercise campaign approval, scheduling or reply tracking. Do not repeat the trial or start outreach based on this result. Keep campaign approval enabled.
 
+## Primary sender status
+
+On 16 December 2026 the primary sender in the private workspace configuration was switched from the Gmail trial address to the Microsoft 365 primary mailbox (`provider: microsoft`). Microsoft Entra OAuth sign-in and domain DMARC/DKIM checks remain pending before any outreach, and campaign email approval remains enabled. Private mailbox addresses, credentials, tokens and local settings stay outside Git.
+
 ## Resume here
 
 Review the existing prospect reports before collecting more contacts. The first pass contains 50 client candidates and 50 partner candidates. These are research records. Qualification and deliverability checks remain open. The sample includes 37 hotels and 45 IT association members. Verify each business before counting it toward the target.
