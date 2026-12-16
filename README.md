@@ -32,3 +32,9 @@ Use separate CSVs for [client outlets](templates/client-candidates.csv) and [cha
 Check that each source ties the phone and email to the named person. Record hospitality operations for outlets and relevant implementation or distribution experience for partners. A directory listing alone does not establish product fit or email deliverability.
 
 These templates are for research. Map the work email column to `email` before using Sellbird's CSV importer.
+
+## Check Gmail connectivity
+
+After configuring a Gmail account, run `sellbird gmail test` to check the authorized mailbox without sending a message. Gmail accepting a send request does not confirm inbox delivery. Check with the recipient before retrying.
+
+See the [Antigravity handover](ANTIGRAVITY_HANDOVER.md) for the trial status and remaining checks.

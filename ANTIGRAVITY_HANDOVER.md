@@ -2,6 +2,10 @@
 
 Updated 16 December 2026
 
+## Gmail trial status
+
+On 16 December 2026 the operator confirmed Gmail accepted one approved test message. Recipient confirmation is pending. The direct provider test did not exercise campaign approval, scheduling or reply tracking. Do not repeat the trial or start outreach based on this result. Verify receipt first and keep campaign approval enabled.
+
 ## Resume here
 
 Review the existing prospect reports before collecting more contacts. The first pass contains 50 client candidates and 50 partner candidates. These are research records. Qualification and deliverability checks remain open. The sample includes 37 hotels and 45 IT association members. Verify each business before counting it toward the target.
