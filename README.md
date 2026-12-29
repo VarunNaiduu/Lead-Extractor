@@ -228,6 +228,14 @@ Keep these rules in mind when running or updating the repository:
 
 ---
 
+## Project Status (Updated 29 Dec 2026)
+
+- **Repository scope:** This private repository tracks source code, docs, blank templates (`templates/`), and [`ANTIGRAVITY_HANDOVER.md`](ANTIGRAVITY_HANDOVER.md). All runtime state (`data/*.attempt`, `data/sellbird.db`, OAuth tokens, local config, and prospect spreadsheets) stays in the local workspace outside Git.
+- **Outreach completed (16–29 Dec 2026):** **82** `.attempt` logs recorded (**79** prospect outreach emails across international channel partners, India direct clients, EDC/payment partners, and Mumbai direct clients, plus **3** delivery tests/trials).
+- **Remaining / next up:** **30** researched Business Central partners ready for outreach when approved, plus **10** imported `guess` prospects in `data/sellbird.db` awaiting an email verification key (Reoon, ZeroBounce, or Hunter) for campaign sending.
+
+---
+
 ## Documentation & Attribution
 
 - **Upstream guide**: [SELLBIRD.md](SELLBIRD.md)
